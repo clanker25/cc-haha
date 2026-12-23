@@ -1,0 +1,8 @@
+{
+  "name": "quality-gate-failure-recovery-fixture",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  }
+}
